@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PixelSky — Living Pixel Weather &amp; Widgets</title>
+  <meta name="description" content="PixelSky turns live weather into handcrafted animated pixel-art worlds and interactive Home Screen &amp; Lock Screen widgets for iPhone, iPad, and Mac." />
+  <style>
+    :root {
+      --bg: #081224;
+      --surface: #10203a;
+      --border: #2c4a75;
+      --text: #eef6ff;
+      --muted: #9eb7d8;
+      --gold: #ffd466;
+      --mint: #5ce8a6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #13294d 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px 64px;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #081224;
+      background: var(--gold);
+      padding: 4px 10px;
+      border-radius: 3px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 2.2rem; margin: 0 0 12px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.2rem; margin: 0 0 10px; color: var(--gold); }
+    p { margin: 0 0 14px; color: var(--muted); }
+    .card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 4px;
+      padding: 20px 22px;
+      margin: 18px 0;
+      box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.35);
+    }
+    ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    a { color: var(--mint); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 12px; }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">PIXELSKY · iPHONE · iPAD · MAC</span>
+    <h1>Living pixel weather for iPhone, iPad &amp; Mac</h1>
+    <p>PixelSky transforms real-time local forecasts into 15 animated pixel-art dioramas, cozy weather pets, and interactive Home Screen, Lock Screen &amp; Desktop widgets.</p>
+
+    <section class="card">
+      <h2>Support &amp; FAQ</h2>
+      <ul>
+        <li><strong>Manage or cancel a subscription:</strong> Open iPhone <em>Settings → Apple Account → Subscriptions → PixelSky</em>, or use the <em>Manage Subscription</em> button in the app's Data tab.</li>
+        <li><strong>Restore purchases:</strong> Open PixelSky → Menu → <em>Data</em> tab → <em>Restore</em>.</li>
+        <li><strong>Widgets not updating:</strong> Open PixelSky once after installing or editing a widget so the latest city and forecast sync immediately.</li>
+        <li><strong>Contact support:</strong> Report an issue or send feedback via <a href="https://github.com/nerez5k/pixelsky/issues">GitHub Support</a>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Weather Data Attribution</h2>
+      <p>Live weather forecasts are powered by <a href="https://api.met.no/">MET Norway Locationforecast 2.0</a> (licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) and optional Apple WeatherKit. City search and geocoding are provided by Apple MapKit / CoreLocation.</p>
+    </section>
+
+    <section class="card">
+      <h2>Legal</h2>
+      <div class="links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple Standard EULA)</a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Maksymilian Bator · PixelSky
+    </footer>
+  </main>
+</body>
+</html>

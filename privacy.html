@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — PixelSky</title>
+  <style>
+    :root {
+      --bg: #081224;
+      --surface: #10203a;
+      --border: #2c4a75;
+      --text: #eef6ff;
+      --muted: #9eb7d8;
+      --gold: #ffd466;
+      --mint: #5ce8a6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 40px 20px 64px;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    h2 { font-size: 1.15rem; margin: 26px 0 8px; color: var(--gold); }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; }
+    a { color: var(--mint); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 24px; }
+    .box {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 4px;
+      padding: 18px 20px;
+      margin: 18px 0;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="./">← Back to PixelSky Support</a></p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: December 25, 2026 · Developer: Maksymilian Bator</p>
+
+    <div class="box">
+      <p style="margin:0;"><strong>Short version:</strong> PixelSky does not require an account, does not track you across apps or websites, and does not sell your personal data. Your location is used solely to fetch weather forecasts for your area.</p>
+    </div>
+
+    <h2>1. Location Data</h2>
+    <p>If you grant "When In Use" location permission, PixelSky reads your approximate device coordinates solely to request live weather forecasts and display the matching city name. Location coordinates are not linked to your identity, are not stored on our own servers, and are never used for advertising or cross-app tracking.</p>
+    <p>You can use PixelSky without granting location access by manually searching and saving cities.</p>
+
+    <h2>2. Weather &amp; Geocoding Providers</h2>
+    <p>To deliver forecasts and city search, PixelSky sends latitude/longitude coordinates (rounded to 4 decimal places where applicable) or city search queries to:</p>
+    <ul>
+      <li><strong>MET Norway</strong> (Locationforecast 2.0, CC BY 4.0) — primary weather provider.</li>
+      <li><strong>Apple WeatherKit &amp; Apple MapKit / CoreLocation</strong> — optional Pro weather provider and city geocoding.</li>
+      <li><strong>Optional custom API provider</strong> (WeatherAPI or OpenWeatherMap) — used only if you explicitly enter your own API key in Settings.</li>
+    </ul>
+
+    <h2>3. Subscriptions &amp; In-App Purchases</h2>
+    <p>PixelSky Pro subscriptions and Lifetime purchases are processed directly by Apple through the App Store (StoreKit). We use <strong>Superwall</strong> solely to display paywalls and synchronize anonymous subscription entitlement state. We do not receive your payment card details or Apple Account credentials, and we do not use IDFA or advertising trackers.</p>
+
+    <h2>4. On-Device Storage</h2>
+    <p>Your saved cities, chosen pixel worlds, widget preferences, and cached forecasts are stored locally on your device using Apple's UserDefaults, App Group container, and Keychain Access Group so that your Home Screen and Lock Screen widgets stay in sync with the main app. Deleting the app removes local app data.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>PixelSky does not knowingly collect personal information from children. Because the app requires no account and performs no behavioral tracking, no personal profile is created.</p>
+
+    <h2>6. Changes &amp; Contact</h2>
+    <p>We may update this Privacy Policy as PixelSky evolves. The latest version is always published on this page. If you have any privacy questions, please reach out via <a href="https://github.com/nerez5k/pixelsky/issues">PixelSky Support on GitHub</a>.</p>
+
+    <footer>
+      © 2026 Maksymilian Bator · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple EULA)</a>
+    </footer>
+  </main>
+</body>
+</html>
